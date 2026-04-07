@@ -3,7 +3,7 @@
 > **Senior End-to-End Computer Vision & Machine Learning Engineer** with 5+ years delivering production-grade AI solutions across biometrics, health monitoring, casino gaming, AR applications, and digital forensics. This repository showcases technical problem-solving through independent projects and research—complementing extensive industry experience detailed on [LinkedIn](https://www.linkedin.com/in/idowu-oluwaseun-animasahun-5b098478/).
 
 ---
-## 🎯 About This Repository
+### 🎯 About This Repository
 The projects here represent **technical assessments, research work, and independent solutions** developed outside of professional employment. For details on production systems deployed in industry settings, please refer to my [LinkedIn profile](https://www.linkedin.com/in/idowu-oluwaseun-animasahun-5b098478/) or contact me for details
 ---
 
